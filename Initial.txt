@@ -1,2 +1,1 @@
-Hi Master! from Dev.
-Writting my second line.
+Clone the remote repo in local. Now we are good to start learning.
